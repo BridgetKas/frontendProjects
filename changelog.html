@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mainContainer {
+            border:1px solid black;
+            text-align: center;
+            border-radius: 10px;
+            width:50%;
+            margin:auto;
+            padding:20px 0px;
+        }
+
+        .shipping {
+            color:grey
+        }
+
+        .changelogContainer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        ul li{
+            list-style: none;
+            padding-bottom: 30px;
+        }
+
+        .content li {
+            font-size: 17px;
+
+        }
+
+        .date li {
+            color: gray;
+            font-size: 15px;
+        }
+
+        .disc {
+            position: relative;
+            border-left: 2px solid #0e0e0e; 
+            height: 20px;
+        }
+
+        .disc::before {
+            content: "";
+            position: absolute;
+            left: -9px;   
+            top: -1px;
+            width: 15px;
+            height: 15px;
+            background-color:#0e0e0e; 
+            border-radius: 50%;
+            padding-bottom: 5px;
+           
+        }
+
+        button {
+            background-color: #0e0e0e;
+            color: white;
+            border: none;
+            padding:15px 25px;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainContainer">
+        <h1>Changelog</h1>
+        <p class="shipping">Here's everything that we have shipped in the past few days.</p>
+
+        <div class="changelogContainer">
+            <ul class="date">
+                <li>September 3, 2024</li>
+                <li>August 28, 2024</li>
+                <li>August 25, 2024</li>
+                <li>August  22, 2024</li>
+                <li>August  15, 2024</li>
+                <li>August  10, 2024</li>
+                <li>August  1, 2024</li>
+            </ul>
+            <div class="lineContainer">
+                <ul>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+                    <li class="disc"></li>
+
+                </ul>
+
+            </div>
+            <ul class="content">
+                <li>Anncouncing Projects on Frontend roadmap</li>
+                <li>Build your learning habits with learning streaks</li>
+                <li>Git and GitHub Roadmap</li>
+                <li>Submit your project solution and get feedback</li>
+                <li>Backend Project Ideas</li>
+                <li>Redis roadmap</li>
+                <li>Changelog page to help you stay in the loop</li>
+            </ul>
+        </div>
+        <button>Visit Complete Changelog</button>
+
+    </div>
+
+
+    
+</body>
+</html>
